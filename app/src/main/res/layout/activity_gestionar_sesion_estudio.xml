@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#383838"
+    tools:context=".GestionarSesionEstudio">
+
+
+    <TextView
+        android:id="@+id/gestionSesionTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Gestionar Sesiones de Estudio"
+        android:textSize="24sp"
+        android:textColor="#ffffff"
+        android:textStyle="bold"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="40dp"/>
+
+    <!-- Campo para la fecha de la sesión de estudio -->
+    <EditText
+        android:id="@+id/sesionFechaEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="48dp"
+        android:layout_marginEnd="24dp"
+        android:backgroundTint="#ffffff"
+        android:hint="Fecha de la sesión (Ej. 2022-03-12)"
+        android:padding="16dp"
+        android:textColor="#ffffff"
+        android:textColorHint="#B6B6B6"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/gestionSesionTitulo"/>
+
+    <!-- Campo para el resumen de la sesión -->
+    <EditText
+        android:id="@+id/sesionResumenEditText"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="24dp"
+        android:backgroundTint="#ffffff"
+        android:hint="Resumen de la sesión"
+        android:padding="16dp"
+        android:textColor="#ffffff"
+        android:textColorHint="#B6B6B6"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/sesionFechaEditText"/>
+
+    <!-- Botón para guardar la sesión de estudio -->
+    <Button
+        android:id="@+id/guardarSesionButton"
+        android:layout_width="0dp"
+        android:layout_height="67dp"
+        android:text="Guardar Sesión de Estudio"
+        android:textColor="#ffffff"
+        android:backgroundTint="#3a7bd5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/sesionResumenEditText"
+        android:layout_marginTop="32dp"/>
+
+    <!-- Texto para mostrar el número total de sesiones -->
+    <TextView
+        android:id="@+id/totalSesionesTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Total de Sesiones: 0"
+        android:textSize="18sp"
+        android:textColor="#ffffff"
+        app:layout_constraintTop_toBottomOf="@+id/guardarSesionButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="32dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
